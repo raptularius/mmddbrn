@@ -4,7 +4,7 @@
 
     <parent>
         <groupId>io.github.raptularius.mmddbrn</groupId>
-        <artifactId>project</artifactId>
+        <artifactId>mmddbrn</artifactId>
         <version>0.11.0-SNAPSHOT</version>
     </parent>
     <artifactId>child-implicit-everything</artifactId>

@@ -45,6 +45,6 @@
     </properties>
 
     <modules>
-        <module>child-implicit-everything</module>
+        <module>mmddbrn/main</module>
     </modules>
 </project>
