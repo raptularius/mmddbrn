@@ -22,5 +22,6 @@
 
     <modules>
         <module>child-implicit-everything</module>
+        <module>child-explicit-im</module>
     </modules>
 </project>
