@@ -9,6 +9,8 @@
 
     <url>https://raptularius.github.io/mmddbrn</url>
 
+    <name>raptularius - mmddbrn</name>
+
     <scm>
         <connection>scm:git:https://github.com/raptularius/mmddbrn</connection>
         <developerConnection>scm:git:git@github.com:raptularius/mmddbrn</developerConnection>
