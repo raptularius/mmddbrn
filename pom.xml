@@ -46,8 +46,5 @@
 
     <modules>
         <module>child-implicit-everything</module>
-        <module>child-explicit-im</module>
-        <module>child-explicit-project-url</module>
-        <module>child-explicit-scm-url</module>
     </modules>
 </project>
