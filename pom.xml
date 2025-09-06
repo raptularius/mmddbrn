@@ -32,6 +32,13 @@
         </license>
     </licenses>
 
+    <developers>
+        <developer>
+            <id>raptularius</id>
+            <name>raptularius</name>
+        </developer>
+    </developers>
+
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.build.outputTimestamp>2025-09-06T07:12:38Z</project.build.outputTimestamp>
