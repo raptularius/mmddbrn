@@ -45,7 +45,7 @@
     </properties>
 
     <modules>
-        <module>child-implicit-im</module>
+        <module>child-implicit-everything</module>
         <module>child-explicit-im</module>
     </modules>
 </project>

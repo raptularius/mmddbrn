@@ -7,10 +7,10 @@
         <artifactId>project</artifactId>
         <version>0.8.0-SNAPSHOT</version>
     </parent>
-    <artifactId>child-implicit-im</artifactId>
+    <artifactId>child-implicit-everything</artifactId>
     <packaging>pom</packaging>
 
-    <name>raptularius - mmddbrn - child-implicit-im</name>
+    <name>raptularius - mmddbrn - child-implicit-everything</name>
 
-    <description>raptularius - mmddbrn - child-implicit-im</description>
+    <description>raptularius - mmddbrn - child-implicit-everything</description>
 </project>
