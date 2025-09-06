@@ -45,6 +45,6 @@
     </properties>
 
     <modules>
-        <module>mmddbrn/main</module>
+        <module>mmddbrn</module>
     </modules>
 </project>

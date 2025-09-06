@@ -4,9 +4,8 @@
 
     <parent>
         <groupId>io.github.raptularius.mmddbrn</groupId>
-        <artifactId>project</artifactId>
+        <artifactId>mmddbrn-int</artifactId>
         <version>0.12.0-SNAPSHOT</version>
-        <relativePath>../..</relativePath>
     </parent>
     <artifactId>mmddbrn</artifactId>
     <packaging>pom</packaging>
