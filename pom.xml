@@ -4,7 +4,7 @@
 
     <groupId>io.github.raptularius.mmddbrn</groupId>
     <artifactId>project</artifactId>
-    <version>0.15.1</version>
+    <version>0.15.2-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <url>https://raptularius.github.io/mmddbrn</url>
